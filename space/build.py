@@ -27,28 +27,39 @@ def main():
         if gap in axes:
             fail("named gap entered as an axis: " + gap)
     entries = data["entries"]
-    names = [e["name"] for e in entries]
-    if len(names) != len(set(names)):
-        fail("entry names are not unique")
-    measured = 0
-    total = 0
+    # Entry versions append by position (space.md section
+    # 6.1): a new reading for an entered approach appends a
+    # new entry version, and the latest version of a name is
+    # the register's current reading of that approach. Every
+    # version is form checked below; the counts and the
+    # verdict checks read the latest versions.
     for entry in entries:
         readings = entry["readings"]
         if set(readings) != set(axes):
             fail("entry " + entry["name"] + " does not carry exactly one reading per axis")
         for axis, reading in readings.items():
-            total += 1
             if reading["state"] not in STATES:
                 fail("bad state on " + entry["name"] + " " + axis)
             if reading["state"] == "measured":
-                measured += 1
                 if not reading.get("value"):
                     fail("measured reading with no value: " + entry["name"] + " " + axis)
                 if not reading.get("source") or not reading.get("pin"):
                     fail("measured reading with no record or pin: " + entry["name"] + " " + axis)
             if reading["state"] == "unmeasured" and reading.get("value") is not None:
                 fail("unmeasured mark carrying a value: " + entry["name"] + " " + axis)
-    byname = {e["name"]: e for e in entries}
+    byname = {}
+    for entry in entries:
+        byname[entry["name"]] = entry
+    measured = 0
+    proposed = 0
+    total = 0
+    for entry in byname.values():
+        for reading in entry["readings"].values():
+            total += 1
+            if reading["state"] == "measured":
+                measured += 1
+            elif reading["state"] == "proposed":
+                proposed += 1
     for verdict in data["verdicts"]:
         for side in ("winner", "loser"):
             if verdict[side] not in byname:
@@ -79,10 +90,12 @@ def main():
         if epoch["epoch"] > 0 and not all(k in epoch for k in ("metric", "set", "searched", "previous")):
             fail("adopted epoch missing metric, set, searched space, or previous scheme")
     print("axes", len(axes))
-    print("entries", len(entries))
+    print("entries", len(byname))
+    print("entry versions", len(entries))
     print("readings", total)
     print("measured readings", measured)
-    print("unmeasured marks", total - measured)
+    print("proposed readings", proposed)
+    print("unmeasured marks", total - measured - proposed)
     print("verdicts", len(data["verdicts"]))
     print("measured verdicts", sum(1 for v in data["verdicts"] if v["state"] == "measured"))
     print("proposed verdicts", sum(1 for v in data["verdicts"] if v["state"] == "proposed"))

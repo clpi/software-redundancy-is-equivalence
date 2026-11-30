@@ -43,6 +43,22 @@ As the validator prints them at the founding landing:
 and what stands unmeasured across the whole space are
 stated in `space.md` section 8.
 
+## Counts after the dominance measurement append
+
+Appended 2026-11-29 (record:
+~/workspace/research/dominance-measurement-2026-11-29.md;
+executed pin 91d396df of the reversible home): 18 new
+entry versions and 6 measured verdicts. The validator now
+prints: 28 axes, 18 entries (36 versions), 504 readings
+over the latest versions, 83 measured readings, 5 proposed
+readings, 416 unmeasured marks — each remaining mark
+naming its exact blocker — 15 verdicts (14 measured,
+1 proposed), 2 epochs. Axes carrying at least one measured
+reading: 11 of 28. The validator's counting reads entry
+versions by position, as section 6.1 of `space.md`
+defines; on the founding file it prints the founding
+counts unchanged.
+
 ## What is not entered, by rule
 
 - The named gaps of `space.md` section 5 (workspacing,
