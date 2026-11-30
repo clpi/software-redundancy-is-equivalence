@@ -1,0 +1,481 @@
+{
+ "entries": [
+  {
+   "args": [],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "prlm"
+  },
+  {
+   "args": [
+    "table",
+    "keyed",
+    "prefix",
+    "token",
+    "checkpoint",
+    "protocol"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "content"
+  },
+  {
+   "args": [
+    "route"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "param"
+  },
+  {
+   "args": [
+    "axes"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "param"
+  },
+  {
+   "args": [
+    "weights"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "param"
+  },
+  {
+   "args": [
+    "overlay"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "param"
+  },
+  {
+   "args": [
+    "threshold"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "param"
+  },
+  {
+   "args": [
+    "bound"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "param"
+  },
+  {
+   "args": [
+    "tiebreak"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "param"
+  },
+  {
+   "args": [
+    "seed"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "param"
+  },
+  {
+   "args": [
+    "addaxis"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "dropaxis"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "reweight"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "edit"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "unedit"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "setroute"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "setthreshold"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "setbound"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "settiebreak"
+   ],
+   "colors": {
+    "state": "settled",
+    "view": "spec"
+   },
+   "head": "rewrite"
+  },
+  {
+   "args": [
+    "decode_determined",
+    "determinism"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "theorem"
+  },
+  {
+   "args": [
+    "decode_spec",
+    "specification"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "theorem"
+  },
+  {
+   "args": [
+    "cert_sound",
+    "certification",
+    "soundness"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "theorem"
+  },
+  {
+   "args": [
+    "cert_blocked",
+    "certification",
+    "blocking"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "theorem"
+  },
+  {
+   "args": [
+    "overlay_roundtrip",
+    "overlay",
+    "exactness"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "theorem"
+  },
+  {
+   "args": [
+    "overlay_cone",
+    "overlay",
+    "cone",
+    "invariance"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "theorem"
+  },
+  {
+   "args": [
+    "ascore_reuse",
+    "reweighting",
+    "incremental",
+    "equals",
+    "full"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "theorem"
+  },
+  {
+   "args": [
+    "spec_unique",
+    "selection",
+    "uniqueness"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "theorem"
+  },
+  {
+   "args": [
+    "greedy_control",
+    "greedy",
+    "not",
+    "certified"
+   ],
+   "colors": {
+    "state": "control",
+    "view": "proof"
+   },
+   "head": "control"
+  },
+  {
+   "args": [
+    "blocked_control",
+    "unresolved",
+    "blocks"
+   ],
+   "colors": {
+    "state": "control",
+    "view": "proof"
+   },
+   "head": "control"
+  },
+  {
+   "args": [
+    "coverage",
+    "bound"
+   ],
+   "colors": {
+    "state": "premise",
+    "view": "spec"
+   },
+   "head": "premise"
+  },
+  {
+   "args": [
+    "certified",
+    "equals",
+    "oracle",
+    "fixture"
+   ],
+   "colors": {
+    "state": "measured",
+    "view": "empirical"
+   },
+   "head": "verdict"
+  },
+  {
+   "args": [
+    "edit",
+    "locality",
+    "exact",
+    "fixture"
+   ],
+   "colors": {
+    "state": "measured",
+    "view": "empirical"
+   },
+   "head": "verdict"
+  },
+  {
+   "args": [
+    "incremental",
+    "equals",
+    "full",
+    "fixture"
+   ],
+   "colors": {
+    "state": "measured",
+    "view": "empirical"
+   },
+   "head": "verdict"
+  },
+  {
+   "args": [
+    "sampled",
+    "distinct",
+    "outputs",
+    "fixture"
+   ],
+   "colors": {
+    "state": "measured",
+    "view": "empirical"
+   },
+   "head": "verdict"
+  },
+  {
+   "args": [
+    "certified",
+    "rate",
+    "half",
+    "fixture"
+   ],
+   "colors": {
+    "state": "measured",
+    "view": "empirical"
+   },
+   "head": "verdict"
+  },
+  {
+   "args": [
+    "real",
+    "checkpoint",
+    "cells"
+   ],
+   "colors": {
+    "state": "unmeasured",
+    "view": "empirical"
+   },
+   "head": "unmeasured"
+  },
+  {
+   "args": [
+    "compression",
+    "horizon",
+    "executable",
+    "bytes"
+   ],
+   "colors": {
+    "state": "proposed",
+    "view": "spec"
+   },
+   "head": "unmeasured"
+  },
+  {
+   "args": [
+    "software-is-reversible",
+    "d05ff699",
+    "frontier",
+    "before",
+    "weights"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "citation"
+  },
+  {
+   "args": [
+    "software-frontier-is-solvable",
+    "pipeline",
+    "worklist"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "citation"
+  },
+  {
+   "args": [
+    "software-redundancy-is-equivalence",
+    "37514fb7",
+    "canonical"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "citation"
+  },
+  {
+   "args": [
+    "software-persistence-is-minimal",
+    "eb01cf2e",
+    "compression"
+   ],
+   "colors": {
+    "state": "proved",
+    "view": "proof"
+   },
+   "head": "citation"
+  }
+ ],
+ "grain": "symbolic",
+ "note": "Append ready extract in the canonical registry term form (head, args, colors). Colors declared in hypergraph.md. The canonical append into clpi/software-redundancy-is-equivalence is a named owned item; this file is its input.",
+ "source": "clpi/software-is-a-parametric-language-model",
+ "append": {
+  "landed": "2026-11-29",
+  "order": "Chris, direct, 2026-11-29: commit them and land them",
+  "from": "extract.json in clpi/software-is-a-parametric-language-model at ca4ca2b39181bb93a717b3edbb58ab476761fa5c",
+  "extract_sha256": "35ea43c2874e89f04405b154ab53e39e4764b8aa45fd89b0be5e7113f40a2f5c",
+  "entries_entered": 41,
+  "standing_registry": "entries.json and epochs.json untouched by this append: 18 entries and epochs zero to two stand byte for byte as before"
+ }
+}

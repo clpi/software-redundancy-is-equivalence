@@ -185,3 +185,20 @@ byte for byte equal at the extract pin.
   the unbounded scheme space, for the definitional
   reason the witness record and the epoch two entry
   state.
+
+## The parametric model terms, appended
+
+A later append, recorded here without editing any figure
+above: the 41 term-form entries of the parametric
+rewritable language model program's hypergraph extract
+are entered in the terms file in this folder (the file
+named terms). The extract is the parametric model
+repository's own file at its landed head, the commit
+beginning ca4ca2b3; its full hash and the append's
+provenance are recorded in the terms file itself. The
+entries stand in the extract's own form — a head, its
+arguments, and its colors. They are not configurations
+of the witnessed set above, and no figure above
+changes: the entries file still holds its 18 entries
+and the epochs file its three epochs, every standing
+entry byte for byte as it was before this append.
