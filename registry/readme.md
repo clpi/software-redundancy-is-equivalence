@@ -202,3 +202,44 @@ of the witnessed set above, and no figure above
 changes: the entries file still holds its 18 entries
 and the epochs file its three epochs, every standing
 entry byte for byte as it was before this append.
+
+## The paint, appended
+
+A later append, recorded here without editing any figure
+above: the first color is painted in this registry, on
+the measurement recorded in the paint record beside this
+readme (the file named paint in this folder). The painter
+is the witness measurement of the positive witness: the
+direct comparison of the two definition texts of the
+witnessed pair, found byte for byte equal at the extract
+pin. Its color stands on the joined edge alone.
+
+- Entries: 21. Unique configurations: 21, all at
+  symbolic grain. The eighteen standing entries stand
+  as recorded above; each gained only an epoch three
+  provenance entry and color pair, by append.
+- New entries, the views of the painted grown graph:
+  level cbor painted (33 terms, 32 edges, excess 1,
+  colored 1, 37 distinct symbols), level msgpack
+  painted (45 terms, 44 edges, excess 1, colored 1, 50
+  distinct symbols), and level all painted (321 terms,
+  320 edges, excess 1, colored 1, 329 distinct
+  symbols). Each painted configuration differs from
+  its grown counterpart in the colored measure alone.
+- Epochs: 4. Epoch three, solved over the twenty one
+  configurations on the standing objective and
+  searched set: weights 9, 2, 8, 6, 5 in the fixed
+  measure order; 21 distinct colors, least gap 6. The
+  solved scheme is the unique optimal scheme in the
+  searched set.
+- The colored weight is now measured: 6. It is forced
+  inside the searched set (the optimum is unique) and
+  separately identifiable in the unbounded scheme
+  space, because the painted and grown counterparts
+  differ only in the colored measure, so any scheme
+  reproducing the solved colors on this set agrees on
+  the colored weight. The excess weight's standing is
+  unchanged in kind: epoch three's solved excess
+  weight is 8 on this set, and the definitional alias
+  of the witness record still bars separate
+  identifiability for excess in the unbounded space.

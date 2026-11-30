@@ -143,6 +143,67 @@
         ]
       },
       "note": "adopted over epoch one on the metric above, measured on the set above; the set now carries one witnessed join, so the excess measure varies over it (zero on the fifteen standing configurations, one on the three grown ones) and no scheme in the searched set with a positive excess weight reaches the solved gap, so the solved excess weight of zero is forced inside the searched set; in the unbounded scheme space the excess weight is not separately identifiable on any set, because excess is by definition the term count minus the edge count, and the scheme with weights 4, 10, 1, 0, 5 in the measure order gives the same colors as the solved scheme on every configuration; the colored measure is constant zero over the whole set still, so its weight stays unidentifiable from the data and the least sum rule sets it to zero; a weighting is never an upper bound and excludes nothing from the registry"
+    },
+    {
+      "epoch": 3,
+      "scheme": [
+        [
+          "terms",
+          9
+        ],
+        [
+          "edges",
+          2
+        ],
+        [
+          "excess",
+          8
+        ],
+        [
+          "colored",
+          6
+        ],
+        [
+          "symbols",
+          5
+        ]
+      ],
+      "metric": "first the count of distinct colors across the registered configurations, then the least gap between distinct colors, then the least weight sum, then the lexicographically least scheme in the fixed measure order",
+      "set": "the twenty one registered configurations of this registry",
+      "searched": "every scheme with each of the five weights from zero to nine inclusive, 100000 schemes, enumerated in lexicographic order",
+      "previous": [
+        [
+          "terms",
+          5
+        ],
+        [
+          "edges",
+          9
+        ],
+        [
+          "excess",
+          0
+        ],
+        [
+          "colored",
+          0
+        ],
+        [
+          "symbols",
+          5
+        ]
+      ],
+      "objective": {
+        "founding": [
+          20,
+          1
+        ],
+        "solved": [
+          21,
+          6
+        ]
+      },
+      "note": "adopted over epoch two on the metric above, measured on the set above; the set now carries three painted configurations, each the grown view at its level with the witness measurement color on the joined edge, so the colored measure varies over the set (one on the three painted configurations, zero on the eighteen standing ones) and each painted configuration differs from its grown counterpart in the colored measure alone; the solved scheme is the unique optimal scheme in the searched set, so its colored weight of six is forced inside the searched set, and it is separately identifiable in the unbounded scheme space as well: any scheme giving the same colors on this set agrees on the colored weight, because the painted and grown counterparts differ only in that measure, so the difference of their colors is the colored weight itself; a weighting is never an upper bound and excludes nothing from the registry"
     }
   ]
 }
