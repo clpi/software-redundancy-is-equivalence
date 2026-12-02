@@ -1,0 +1,351 @@
+{
+ "what": "per approach manifests of pinned external inputs for the approach space register, produced round 17 lane 5, 2026-12-01",
+ "register pin before": "5aed8f0c2c301986aa176dbe906f985073323882",
+ "manifests": [
+  {
+   "approach": "frontier",
+   "family": "selection",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "scalar",
+   "family": "selection",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "dual",
+   "family": "stop",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "budget",
+   "family": "stop",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "cone",
+   "family": "repair",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "scratch",
+   "family": "repair",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "scan",
+   "family": "repair",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "distinct",
+   "family": "closure",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "blind",
+   "family": "closure",
+   "subject file": "validation-lane2.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "random",
+    "itertools",
+    "json",
+    "time",
+    "math",
+    "collections"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "combination",
+   "family": "action",
+   "subject file": "actions.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "json",
+    "math",
+    "random",
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "obscurity",
+   "family": "action",
+   "subject file": "actions.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "json",
+    "math",
+    "random",
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "explicit",
+   "family": "action",
+   "subject file": "actions.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "json",
+    "math",
+    "random",
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "greedy",
+   "family": "action",
+   "subject file": "actions.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "json",
+    "math",
+    "random",
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "linear",
+   "family": "weight",
+   "subject file": "meta.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "max",
+   "family": "weight",
+   "subject file": "meta.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "squared",
+   "family": "weight",
+   "subject file": "meta.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "overlay",
+   "family": "weight",
+   "subject file": "meta.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  },
+  {
+   "approach": "lexicographic",
+   "family": "weight",
+   "subject file": "meta.py",
+   "subject pin": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+   "subject home": "clpi/software-is-reversible",
+   "imported modules": [
+    "sys"
+   ],
+   "imported modules kind": "every imported module ships with the interpreter (standard library); no module outside the interpreter and the subject home is imported",
+   "pinned external inputs": [
+    "CPython 3.12.3"
+   ],
+   "pinned external input count": 1,
+   "counting rule": "an external input is an input from outside the subject and its home repository, pinned by exact version in this manifest; standard library modules are carried by the interpreter pin and are not counted again"
+  }
+ ]
+}
