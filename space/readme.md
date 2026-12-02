@@ -72,3 +72,16 @@ counts unchanged.
   timed run under any of these contracts stands in the
   cited records, so the speed axis carries unmeasured
   marks throughout, printed, not filled.
+
+## Counts after the round 17 setup append
+
+Appended 2026-12-01 (record:
+~/workspace/research/round17-lane5-dominance-spaces-2026-12-01.md):
+18 new entry versions carrying one new measured reading
+each, on the setup axis, counted from the per approach
+manifests landed in space/manifests.json at 216840ea
+(each manifest read whole: 1 pinned external input, the
+interpreter pin). No other reading changed. Counts over
+the latest versions: 28 axes, 18 entries (54 versions),
+504 readings, 101 measured, 5 proposed, 398 unmeasured;
+axes carrying at least one measured reading: 12 of 28.
